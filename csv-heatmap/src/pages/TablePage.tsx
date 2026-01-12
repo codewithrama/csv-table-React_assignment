@@ -15,6 +15,7 @@ function TablePage() {
 
   const toggleColumn = (key: string) => {
     setHiddenColumns((prev) =>
+      //new
       prev.includes(key) ? prev.filter((c) => c !== key) : [...prev, key]
     );
   };
